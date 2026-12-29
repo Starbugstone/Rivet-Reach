@@ -35,7 +35,7 @@ An initial save-resume run passed its assertions but exited with `-1073741819` o
 
 Original source: [Wrench.blend](../../ArtSource/Wrench/Wrench.blend), [reproduction script](../../Tools/create_wrench.py), [source render](../../ArtSource/Wrench/wrench-review.png), [source geometry](../../ArtSource/Wrench/geometry-report.json). The Blender evaluated source reports **1,052 triangles**. [Actual Unity import](connections-2026-09-12/wrench-import.txt) reports **892 triangles, one renderer**, shared Workshop material, approximately **0.21 × 0.54 × 0.04 m**, with normals and UVs. Counts describe different source/import representations.
 
-Inspected the Blender render and actual player screenshots: [held wrench](connections-2026-09-12/wrench-held.png), [blue item input](connections-2026-09-12/item-end-blue-input.png), [red item output](connections-2026-09-12/item-end-red-output.png), [paired fluid arrows](connections-2026-09-12/fluid-end-arrows.png), [vertical ends](connections-2026-09-12/vertical-fluid-arrows.png) and [pipe help](connections-2026-09-12/pipe-connection-help.png). Blue enters the machine; red leaves it. Indicators remain visible with empty hands and idle flow. No player model or animation asset was replaced by this feature.
+Inspected the Blender render and actual player screenshots: held wrench, blue item input, red item output, paired fluid arrows, vertical ends and pipe help. Blue enters the machine; red leaves it. Indicators remain visible with empty hands and idle flow. No player model or animation asset was replaced by this feature.
 
 ## Reproduction and limits
 
@@ -45,7 +45,7 @@ Run `Tools/Verify-Connections.ps1` for the playable scenario. Pass `-LegacyDirec
 
 The wrench recipe is a working balance choice: three iron ingots at a workbench; stack limit one. Item endpoints use existing supported inventories (including chests and boiler fuel); ordinary furnaces/workbenches gain no new logistics channel. Output cannot extract a crusher's raw input slot or create inputs on an output-only machine. Indicators refresh nearby endpoints within 32 m, sharing meshes/materials. Large-factory profiling, multiplayer authority and user artistic/gameplay acceptance remain unmeasured.
 
-The wiki export contains **132 items and 108 total crafting/processing recipes**. All generated item/reference pages were refreshed; the new wrench and Pipes guide are linked from navigation and affected power/fluid/tank/signal guides. GitHub Markdown API output was inspected in Chromium: all 132 item-index images loaded, the wrench page loaded all seven images, its iron ingredient link opened the iron-ingot page, and the Pipes guide had no document overflow at 390×844. Retained previews: [recipe](connections-2026-09-12/wiki-wrench-recipe.png), [narrow guide](connections-2026-09-12/wiki-pipes-mobile.png). The preview uses approximate wiki styling; live publication is checked separately.
+The wiki export contains **132 items and 108 total crafting/processing recipes**. All generated item/reference pages were refreshed; the new wrench and Pipes guide are linked from navigation and affected power/fluid/tank/signal guides. GitHub Markdown API output was inspected in Chromium: all 132 item-index images loaded, the wrench page loaded all seven images, its iron ingredient link opened the iron-ingot page, and the Pipes guide had no document overflow at 390×844. Retained previews: recipe, narrow guide. The preview uses approximate wiki styling; live publication is checked separately.
 
 ## Published wiki
 

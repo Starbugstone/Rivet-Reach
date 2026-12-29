@@ -18,7 +18,7 @@ Two ordinary Editor Play startups [passed](hifi-editor-startup.txt), exercising 
 
 ## Listening review
 
-![Persistent volume control in the dated audio build](hifi-unity-settings.png)
+*Capture: Persistent volume control in the dated audio build.*
 
 Listen to the [eight-second audio audition](hifi-audio-preview.wav): wind, grass/stone footsteps, equipment, stone/wood contact and breakage, pickup and landing. It is an arranged mix of generated masters, **not runtime audio capture**. [preview_sound_assets.py](../../Tools/preview_sound_assets.py) reproduces it. Runtime distance, shelter and pitch variation are applied separately.
 

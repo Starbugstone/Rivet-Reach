@@ -24,7 +24,7 @@ Each frozen case warms for 12 frames and compares 30 frames. The moving-sun case
 
 The frozen baseline still changed with directional shadows disabled, isolating animated AO from cast-shadow movement. The fixed moving-sun case retains ordinary shadow motion. Visual inspection of the matching captures confirms terrain/tree shadows and contact shading remain present. The static sampling pattern differs slightly from Blue Noise; it is not a promise of identical shading pixels between methods.
 
-[Baseline capture](shadow-baseline-2026-09-10.png) · [Fixed capture](shadow-fixed-2026-09-10.png)
+Baseline capture · Fixed capture
 
 Baseline capture timestamp: **18:23:19 UTC**; fixed: **18:25:48 UTC**. Both native runs completed with one successful harness assertion and no recorded runtime errors. Both builds completed with zero errors and warnings. These are focused rendering checks, not a rerun of the earlier broad gameplay suite.
 

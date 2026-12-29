@@ -36,13 +36,13 @@ The final whole-run frame median/p95/max were 11.11/11.17/140.30 ms; screenshot 
 
 ## Visual evidence
 
-![Original Blender axe render](tree-axe-source.png)
+*Capture: Original Blender axe render.*
 
-![Forward-facing axe beside a generated tree](tree-axe-world.png)
+*Capture: Forward-facing axe beside a generated tree.*
 
-![Axe during its mining swing](tree-axe-swing.png)
+*Capture: Axe during its mining swing.*
 
-[The same tree after felling and natural leaf decay](tree-after-cut.png) shows the resulting terrain edit. These are captures of the tested build.
+The same tree after felling and natural leaf decay shows the resulting terrain edit. These are captures of the tested build.
 
 ## Scope and limits
 

@@ -13,7 +13,7 @@ Local review executable: **`Builds/SurvivalHUD/RivetReach.exe`**, Unity **6000.4
 
 ## Inspected Unity captures
 
-[HUD food and full armor](survival-hud-2026-09-11.png) · [Half-filled armor](survival-half-icons-2026-09-11.png) · [Equipment shields](survival-equipment-icons-2026-09-11.png) · [Full food and empty armor after respawn](survival-respawn-icons-2026-09-11.png).
+HUD food and full armor · Half-filled armor · Equipment shields · Full food and empty armor after respawn.
 
 The ten food silhouettes and ten shields are original code-authored UI meshes. Empty positions stay visible, odd values use half icons, and health retains its existing hearts. HUD and equipment protection counters no longer show numbers. The old numeric HUD/armor captures are superseded and retained in Git history.
 

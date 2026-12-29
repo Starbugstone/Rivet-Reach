@@ -19,10 +19,10 @@ The settled-view sample measured a median **11.112 ms**, p95 **11.130 ms**, and 
 
 The following are actual player captures, inspected after the review:
 
-- [Sea](fluids/fluid-sea.png)
-- [River channel](fluids/fluid-river.png)
-- [Seven-cell source spread](fluids/fluid-seven-cell-flow.png)
-- [Renewable pool and bucket hotbar](fluids/fluid-renewable-pool.png)
+- Sea
+- River channel
+- Seven-cell source spread
+- Renewable pool and bucket hotbar
 
 Water surfaces appear with their own transparent material; the terrain underneath remains visible. The spread fixture shows decreasing fluid levels and the bounded footprint. No third-party water texture, shader or model was introduced.
 

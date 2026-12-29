@@ -17,7 +17,7 @@ The [build summary](eating-2026-09-12-build-summary.txt) records success with **
 
 ## Rendered evidence
 
-[Animation preview](eating-2026-09-12-preview.mp4) contains 110 consecutive game-rendered frames at fixed 60 Hz (1.83 seconds), encoded through Blender without interpolation. It shows the lift, bite pulses, food-coloured fragments falling and recovery. Reviewed stills: [resting grip](eating-2026-09-12-rest.png), [baked potato and crumbs](eating-2026-09-12-baked.png), [raw potato, female alternate skin](eating-2026-09-12-raw.png). The raised food stays below the crosshair and above the status bars; the forearm extends through the lower HUD area.
+[Animation preview](eating-2026-09-12-preview.mp4) contains 110 consecutive game-rendered frames at fixed 60 Hz (1.83 seconds), encoded through Blender without interpolation. It shows the lift, bite pulses, food-coloured fragments falling and recovery. Reviewed stills: resting grip, baked potato and crumbs, raw potato, female alternate skin. The raised food stays below the crosshair and above the status bars; the forearm extends through the lower HUD area.
 
 Crumbs reuse the original authored chip mesh, with a separate fixed pool of 32 particles, short fading lifetimes and no collectible drops. The optional first-person shader depth setting defaults off for existing world debris. The arm solve preserves the authored limb lengths and food socket; no replacement player model, clip or dependency is introduced by this change.
 

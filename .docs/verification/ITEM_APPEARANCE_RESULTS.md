@@ -16,15 +16,15 @@ The opt-in `-rr-item-appearance` scenario selects every registered item in the r
 
 | Items | Comparison sheet |
 | --- | --- |
-| First 30 registered entries | [Sheet 1](item-appearance-2026-09-12/catalog-1.png) |
-| Entries 31–60 | [Sheet 2](item-appearance-2026-09-12/catalog-2.png) |
-| Entries 61–90 | [Sheet 3](item-appearance-2026-09-12/catalog-3.png) |
-| Entries 91–120 | [Sheet 4](item-appearance-2026-09-12/catalog-4.png) |
-| Remaining entries | [Sheet 5](item-appearance-2026-09-12/catalog-5.png) |
+| First 30 registered entries | Sheet 1 |
+| Entries 31–60 | Sheet 2 |
+| Entries 61–90 | Sheet 3 |
+| Entries 91–120 | Sheet 4 |
+| Remaining entries | Sheet 5 |
 
-![Copper wire spool and its inventory icon](item-appearance-2026-09-12/copper-wire.png)
+*Capture: Copper wire spool and its inventory icon.*
 
-[Other player appearance](item-appearance-2026-09-12/copper-other-appearance.png).
+Other player appearance.
 
 The wiki refresh passed generation and publishing checks for **128 item pages, 106 recipes, 137 total pages and 5,481 local links/images**. All **436 exported source fingerprints** match the staged commit contents; unrelated in-progress gameplay changes were excluded from that export.
 

@@ -17,16 +17,16 @@ The later [Creative workshop run](CREATIVE_RESULTS.md) checks these systems with
 
 ## Actual player captures
 
-![Formed player-built tank with connected glass and separate pipe routes](multiblock-formed-connected-tank-2026-09-10.png)
+*Capture: Formed player-built tank with connected glass and separate pipe routes.*
 
-![Tank controller quantity, capacity and recovery controls](multiblock-controller-ui-2026-09-10.png)
+*Capture: Tank controller quantity, capacity and recovery controls.*
 
 | Review | Capture |
 |---|---|
-| Controller, hatch, sensor and wired valve detail | [Tank controls and fittings](multiblock-controls-and-pipe-additions-2026-09-10.png) |
-| Independent fittings on an actual Item Pipe | [Pipe interface](multiblock-pipe-channel-ui-2026-09-10.png) |
-| Missing member coordinate with retained contents | [Breach diagnostics](multiblock-breach-diagnostics-2026-09-10.png) |
-| Repaired tank after residency round trip | [Connected side window](multiblock-repaired-side-window-2026-09-10.png) |
+| Controller, hatch, sensor and wired valve detail | Tank controls and fittings |
+| Independent fittings on an actual Item Pipe | Pipe interface |
+| Missing member coordinate with retained contents | Breach diagnostics |
+| Repaired tank after residency round trip | Connected side window |
 
 ## Verification boundary
 

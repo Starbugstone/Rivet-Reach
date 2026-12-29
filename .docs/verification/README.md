@@ -1,5 +1,7 @@
 # Current verification evidence
 
+**Pictures:** the captures these reports describe were removed on 2026-12-29 to keep checkouts small. They remain in Git history: browse [this folder at `2dc6577`](https://github.com/Starbugstone/Rivet-Reach/tree/2dc6577/.docs/verification). Reports, logs, measurements and the preview clips are unchanged.
+
 [Named bridges and chunk loaders](BRIDGE_RESULTS.md): private pairs, remote resource conservation, persistent chunk tickets and schema-9 saves.
 
 [Shift + wrench click](SHIFT_WRENCH_RESULTS.md): crouched item/fluid end configuration and one change per press.

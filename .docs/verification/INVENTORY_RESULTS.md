@@ -13,7 +13,7 @@ The player now has **56 backpack slots (seven rows of eight)** and a **15-slot h
 - **24 full-world legacy assertions:** actual schema 2, 3 and 4 checkpoints load, reject unrelated content changes, migrate to the current schema and then round-trip byte-exactly while paused. [Report](inventory-2026-09-12/legacy-runtime-report.json).
 - Existing [domain](inventory-2026-09-12/domain-checks.txt), [crafting](inventory-2026-09-12/crafting-checks.txt) and [survival](inventory-2026-09-12/survival-checks.txt) suites pass with capacity-aware full-inventory and randomized-operation fixtures.
 
-Actual captures were visually inspected: [seven-row inventory after loading](inventory-seven-rows-2026-09-12.png) and [15-slot HUD](inventory-hotbar-2026-09-12.png). The added row fits beside personal crafting and equipment; the HUD hotbar stays centered with its existing slot size.
+Actual captures were visually inspected: seven-row inventory after loading and 15-slot HUD. The added row fits beside personal crafting and equipment; the HUD hotbar stays centered with its existing slot size.
 
 ## Reproduce and limits
 

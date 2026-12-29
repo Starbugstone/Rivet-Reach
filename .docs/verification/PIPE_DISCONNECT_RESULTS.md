@@ -16,7 +16,7 @@ Unity **6000.4.4f1**, Windows x64 Development, Direct3D11, `Builds/Connections/R
 
 ## Visual review and limits
 
-Inspected actual player captures of [disconnected item](pipe-disconnect-2026-09-12/item-end-disconnected.png) and [fluid](pipe-disconnect-2026-09-12/fluid-end-disconnected.png) terminals, [reconnected blue Input](pipe-disconnect-2026-09-12/item-end-blue-input.png), [restored settings](pipe-disconnect-2026-09-12/restored-connection-directions.png) and [pipe help](pipe-disconnect-2026-09-12/pipe-connection-help.png). Both disabled terminals leave a visible gap while the other end remains attached. Existing Blender meshes are reused; the zero/one-connection straight variants retract through presentation transforms. The pipe block and its wrench target remain present.
+Inspected actual player captures of disconnected item and fluid terminals, reconnected blue Input, restored settings and pipe help. Both disabled terminals leave a visible gap while the other end remains attached. Existing Blender meshes are reused; the zero/one-connection straight variants retract through presentation transforms. The pipe block and its wrench target remain present.
 
 No new save record layout or schema is introduced: the previously reserved two-bit value 3 means disconnected. Existing defaults, Input and Output retain their meaning. Older executables reject saves that contain disconnected ends; use this updated player for those saves. These focused checks do not establish large-factory performance or user acceptance of the appearance.
 

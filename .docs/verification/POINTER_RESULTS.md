@@ -27,6 +27,6 @@ The [native runtime report](pointer-2026-09-11/runtime-report.json) passes **833
 
 [Crafting domain checks](pointer-2026-09-11/crafting-checks.txt), [starter recipe checks](pointer-2026-09-11/starter-recipe-checks.txt), [recipe transfer checks](pointer-2026-09-11/transfer-checks.txt) and [browser index checks](pointer-2026-09-11/index-checks.txt) also pass during the build.
 
-Inspected images: [inventory/sidebar](pointer-2026-09-11/sidebar-inventory.png) and [recipe overlay](pointer-2026-09-11/crusher-recipe.png). The station, portrait, tooltip and recipe overlay retain their ordering and readable layout.
+Inspected images: inventory/sidebar and recipe overlay. The station, portrait, tooltip and recipe overlay retain their ordering and readable layout.
 
 Reproduce with `powershell -File Tools/Verify-RecipeBrowser.ps1 -Build -OutputDirectory <fresh Windows path>`. The script builds an isolated snapshot, preserving the open project and recovery files. The benchmark writes `pointer-timings.csv` alongside existing crafting timings and the runtime report. No release package was replaced. Large factories, higher resolutions and subjective pointer feel still require play review.

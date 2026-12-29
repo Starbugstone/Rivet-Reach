@@ -15,7 +15,7 @@ The final [build summary](compost-mixing-2026-09-14/build-summary.txt) records z
 
 Original Blender [autocomposter source render](../../ArtSource/Compost/auto_composter-review.png) was compared with the imported model and actual player captures. The upgrade retains the wooden bin silhouette and adds iron bands, gold fittings and an outlet. Imported measurements are **2,840 triangles / two renderers** for the autocomposter; the basic bin and Compost retain 1,956 / 520 triangles. [Import measurements](compost-mixing-2026-09-14/imports.txt). No third-party assets or dependencies were introduced.
 
-The [player guide](../wiki/Compost.md) shows the revised deposit UI, filled basic bin, ejected Compost, powered automatic interface and connected chest/pipe/battery setup. Actual [basic recipe](compost-mixing-2026-09-14/compost-bin-recipe.png), [automatic recipe](compost-mixing-2026-09-14/compost-auto-recipe.png) and [contribution browser](compost-mixing-2026-09-14/compost-conversion-recipe.png) captures accompany those views.
+The [player guide](../wiki/Compost.md) shows the revised deposit UI, filled basic bin, ejected Compost, powered automatic interface and connected chest/pipe/battery setup. Actual basic recipe, automatic recipe and contribution browser captures accompany those views.
 
 ## Reproduction and limits
 
@@ -27,6 +27,6 @@ Long-session encounter/food/electricity balance, very large composter farms and 
 
 [Wiki deployment 34878054396](https://github.com/Starbugstone/Rivet-Reach/actions/runs/34878054396) passed from repository commit `6962ccc`, publishing wiki commit `f912b2c`. Validation covers **201 pages / 8,614 links and images**, 178 items and 183 crafting/processing/contribution entries. The first deployment caught an omitted generated catalog; the corrected Unity export uses committed source assets. The workstation's pre-existing terrain-texture edit was backed up and restored byte-for-byte, and is not part of this change.
 
-Live Chromium review loaded all six guide captures and all images on the basic bin, autocomposter and Compost pages (31 / 32 / 115). The autocomposter recipe also passed a 390-pixel mobile review without horizontal page overflow; its gold ingredient link opened the correct item page. [Deployment and navigation results](compost-mixing-2026-09-14/wiki-deployment.json), [live guide](compost-mixing-2026-09-14/wiki-live-Compost.png), [mobile recipe](compost-mixing-2026-09-14/wiki-live-auto-mobile.png).
+Live Chromium review loaded all six guide captures and all images on the basic bin, autocomposter and Compost pages (31 / 32 / 115). The autocomposter recipe also passed a 390-pixel mobile review without horizontal page overflow; its gold ingredient link opened the correct item page. [Deployment and navigation results](compost-mixing-2026-09-14/wiki-deployment.json), live guide, mobile recipe.
 
 [Issue #10](https://github.com/Starbugstone/Rivet-Reach/issues/10) now records mixed deposits, random output, manual-only bins, electric automation and schema-11 migration as complete. Its other systems and sustained balance checks remain pending; the issue stays open.

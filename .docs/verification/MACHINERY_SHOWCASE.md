@@ -8,33 +8,33 @@ The staged session contains a 6×5×5 tank, visible shared water storage, a leve
 
 ### Golden workshop
 
-![Workshop and tank in afternoon sunlight](machinery-01-golden-workshop-2026-09-10.png)
+*Capture: Workshop and tank in afternoon sunlight.*
 
 ### Tank hero
 
-![Low angle across the connected tank shell](machinery-02-tank-hero-2026-09-10.png)
+*Capture: Low angle across the connected tank shell.*
 
 ### Connected controls
 
-![Tank interfaces and pipe channel fittings](machinery-03-connected-controls-2026-09-10.png)
+*Capture: Tank interfaces and pipe channel fittings.*
 
 ### Blue hour
 
-![Workshop lamps and tank at dusk](machinery-04-blue-hour-2026-09-10.png)
+*Capture: Workshop lamps and tank at dusk.*
 
 ### Steam and steel
 
-![Boiler and alternator detail with tank behind](machinery-05-steam-and-steel-2026-09-10.png)
+*Capture: Boiler and alternator detail with tank behind.*
 
 ### Vertical routing and junctions
 
-![Overhead fluid header with vertical bends and real branches](machinery-06-vertical-junctions-2026-09-10.png)
+*Capture: Overhead fluid header with vertical bends and real branches.*
 
 ## Pipe revision
 
 Following the user’s image review, the connected pipes use uniform straights and rounded elbows; branch fittings appear only at actual T/cross/multi-axis junctions. Enclosed signal/power conductors follow the same shape rules. The independent fitted leads also connect continuously across cell boundaries.
 
-![Actual Blender source review of straight, elbow, T, cross, vertical and six-way shapes](connected-pipes-blender-2026-09-10.png)
+*Capture: Actual Blender source review of straight, elbow, T, cross, vertical and six-way shapes.*
 
 ## Measured evidence
 

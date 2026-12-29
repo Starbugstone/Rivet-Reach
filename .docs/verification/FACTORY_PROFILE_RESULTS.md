@@ -93,7 +93,7 @@ The native player exits **0**, with **2,263 assertions and no errors**. These in
 - [Fixture population](factory-profile-2026-09-22/Native1/stress-workload.txt), [checkpoint](factory-profile-2026-09-22/Native1/stress-save.txt), [view reuse](factory-profile-2026-09-22/Native1/view-reuse.txt), [interaction probe](factory-profile-2026-09-22/Native1/interactions.json).
 - Analysis validates consecutive Unity frames, nonnegative counter deltas, one power/item/fluid/topology call and two processing calls per factory tick. All 27 scope columns are present. Unsupported legacy profiler/allocation fields remain unavailable, not zero-cost claims.
 
-![Actual large factory with the new timing overlay](factory-profile-2026-09-22/Native1/stress-diagnostics.png)
+*Capture: Actual large factory with the new timing overlay.*
 
 Actual September 22 capture, visually checked at 1920×1080. The overlay's short rolling window is not the full-workload distribution. It correctly shows the loaded factory; capture and file writes are outside measurement windows.
 

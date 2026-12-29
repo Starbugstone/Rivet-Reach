@@ -6,7 +6,7 @@
 
 - Unity **6000.4.4f1**, Windows x64 Development player: `Builds/Creative/RivetReach.exe`. Final [build](shift-wrench-2026-09-12/build.txt): **0 errors, 0 warnings**. [Artifact/source hashes](shift-wrench-2026-09-12/artifact-hashes.json) identify the tested executable, assembly and changed runtime sources.
 - Final native-player [report](shift-wrench-2026-09-12/runtime-report.json): **408 assertions passed**, [exit code 0](shift-wrench-2026-09-12/exit-code.txt). Actual queued keyboard/mouse events crouch the player and cycle both item and fluid ends through all three states, including reconnecting a missing arm, preserving the opposite end, avoiding inventory opening, keeping the wrench, and changing only once while held. Existing ordinary-use, reach, targeting, persistence and connection scenarios also pass.
-- Visually reviewed final in-game captures: [item Output](../wiki/images/shift-wrench-item-output.png) and [fluid Output](shift-wrench-2026-09-12/shift-wrench-fluid-output.png). Both show the crouched camera, held wrench, red source arrow, blue destination arrow and preserved connection feedback.
+- Visually reviewed final in-game captures: [item Output](../wiki/images/shift-wrench-item-output.png) and fluid Output. Both show the crouched camera, held wrench, red source arrow, blue destination arrow and preserved connection feedback.
 
 ## Limits and reproduction
 

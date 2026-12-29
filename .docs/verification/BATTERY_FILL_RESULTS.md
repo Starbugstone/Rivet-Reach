@@ -17,11 +17,11 @@ The user's stored-power screenshot prompted a visible internal charge level. [BA
 
 | Empty | 11.8 kJ / 100 kJ |
 |---|---|
-| ![Empty battery](images/battery-fill-empty-2026-09-12.png) | ![Battery at 11.8 percent](images/battery-fill-11-8-percent-2026-09-12.png) |
+| Empty battery | Battery at 11.8 percent |
 
 | 50 kJ / 100 kJ | 100 kJ / 100 kJ |
 |---|---|
-| ![Half charged](images/battery-fill-half-2026-09-12.png) | ![Fully charged](images/battery-fill-full-2026-09-12.png) |
+| Half charged | Fully charged |
 
 Artifact SHA-256 fingerprints:
 

@@ -22,9 +22,9 @@ The [Windows build](hand-crank-build-2026-09-12.txt) succeeded with **zero error
 
 The [actual player run](hand-crank-runtime-2026-09-12.json) passed **28 assertions** at 1280×800 on Direct3D 11 (i7-10750H / RTX 2060): four-side socket alignment, actual right-click placement without opening the battery, a single right-click storing exactly 50 J, held Use producing repeated complete turns, visible pivot animation, release/look-away behavior, paused paid work, battery inspection and disk save/load preserving exact charge and the remaining paid turn. No runtime errors were logged.
 
-![Original crank attached directly to a battery](hand-crank-battery-2026-09-12.png)
+*Capture: Original crank attached directly to a battery.*
 
-![Battery retains manually generated energy after cranking stops](hand-crank-stored-power-2026-09-12.png)
+*Capture: Battery retains manually generated energy after cranking stops.*
 
 Both actual Unity screenshots were visually inspected against the Blender source: the mount, winding, wheel and handle remain recognizable and the assembly meets the battery face. The battery interface shows the retained 0.35 kJ from the fixture's manual turns.
 

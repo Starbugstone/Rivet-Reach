@@ -8,29 +8,29 @@ Implementation of the V1 workshop in [issue #2](https://github.com/Starbugstone/
 
 The images below are captures of the actual Unity player and imported Blender models. The reproducible review fixture builds a workshop in a normal generated world; it seeds machine contents for verification. Ordinary sessions still start empty-handed. The camera is scripted for inspection, and the scene is not a completed survival playthrough.
 
-![Running workshop with independent blue signal, electrical cable, item transport and water loop](industry-workshop-running.png)
+*Capture: Running workshop with independent blue signal, electrical cable, item transport and water loop.*
 
 [Download the six-second gameplay clip](industry-workshop-preview.mp4): actual 1280×720 Unity frames at 30 fps, with crusher ON → OFF → ON and a moving inspection camera. Silent; no generated or interpolated frames. Capture and encoding are excluded from the frame-time sample.
 
-![Boiler, alternator and crusher detail](industry-workshop-close.png)
+*Capture: Boiler, alternator and crusher detail.*
 
 ## Machine interfaces and states
 
 Each machine uses the existing inventory, typography, dark panels and gold controls. Relevant input/output slots, progress, fuel, water, electrical allocation, signal status and port descriptions vary by machine. Bucket actions are whole-container transactions. The bench uses the real shared recipe registry with a 4×4 grid.
 
-![Crusher running with signal ON and allocated power](industry-crusher-running-ui.png)
+*Capture: Crusher running with signal ON and allocated power.*
 
 | State / interface | Actual player capture |
 |---|---|
-| Signal OFF, zero processing demand | [Disabled crusher](industry-crusher-disabled-ui.png) |
-| Signal ON, disconnected electrical cable | [No-power crusher](industry-crusher-no-power-ui.png) |
-| Boiler fuel and water | [Boiler](industry-boiler_engine-ui.png) |
-| Mechanical shaft to electrical output | [Alternator](industry-alternator-ui.png) |
-| Source water intake and buffer | [Pump](industry-pump-ui.png) |
-| Finite terrain excavation | [Drill](industry-drill-ui.png) |
-| Storage and bucket transactions | [Water tank](industry-water_tank-ui.png) |
-| Electrical illumination | [Workshop lamp](industry-workshop_lamp-ui.png) |
-| Shared crafting at 4×4 | [Machinist’s Bench](industry-machinist-ui.png) |
+| Signal OFF, zero processing demand | Disabled crusher |
+| Signal ON, disconnected electrical cable | No-power crusher |
+| Boiler fuel and water | Boiler |
+| Mechanical shaft to electrical output | Alternator |
+| Source water intake and buffer | Pump |
+| Finite terrain excavation | Drill |
+| Storage and bucket transactions | Water tank |
+| Electrical illumination | Workshop lamp |
+| Shared crafting at 4×4 | Machinist’s Bench |
 
 ## Reproduce
 

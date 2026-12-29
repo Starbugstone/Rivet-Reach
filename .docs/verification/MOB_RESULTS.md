@@ -13,10 +13,10 @@ Both original creature sources and explicit FBX exports were generated with Blen
 | Rustback beetle | 904 | 526 | 9 | 1 | Idle, Walk, Attack, Death |
 | Dusk prowler | 1,476 | 852 | 9 | 1 | Idle, Walk, Attack, Death |
 
-![Rustback front](RustbackBeetle-front.png)
-![Rustback back](RustbackBeetle-back.png)
-![Dusk prowler front](DuskProwler-front.png)
-![Dusk prowler back](DuskProwler-back.png)
+*Capture: Rustback front.*
+*Capture: Rustback back.*
+*Capture: Dusk prowler front.*
+*Capture: Dusk prowler back.*
 
 ## Unity import and build evidence
 
@@ -56,9 +56,9 @@ The [complete runtime report](mob-runtime-report.json) records **56 passing chec
 
 The player ran on an **Intel Core i7-10750H / NVIDIA GeForce RTX 2060**. It recorded **nine scheduled AI path searches** and a **6.193 ms maximum measured mob simulation tick** during this short mixed verification workload. That timer surrounds `MobSystem.Tick`, excluding rendering/animation presentation and manual fixture setup; it is not a steady frame-time, allocation or stress-test claim. The explicit navigation budget check passed. Extended crowded encounters, long mazes, low-end hardware and long-session balance have not been established by this run.
 
-![Imported creatures in daylight](mobs-import-day.png)
-![Imported creatures under the shared night sky](mobs-import-night.png)
-![Actual dagger hit and creature health target](mob-combat-target.png)
+*Capture: Imported creatures in daylight.*
+*Capture: Imported creatures under the shared night sky.*
+*Capture: Actual dagger hit and creature health target.*
 
 The day capture shows the two distinct silhouettes, palette regions and faces in the actual world. The night capture follows the day/night owner's lighting and leaves the prowler substantially darker; night visibility and encounter tuning should be judged in play. The combat capture shows the imported beetle, existing held dagger and its reduced health bar. These are actual player screenshots, not concept images.
 

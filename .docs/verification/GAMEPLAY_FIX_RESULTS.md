@@ -13,7 +13,7 @@ The local Windows review build is **`Builds/GameplayFixes/RivetReach.exe`**, pro
 - Persistence regression against the delivered build: [save/load/failure recovery](gameplay-fixes/save-report.json) **183 passed** and [fresh-process continuation](gameplay-fixes/save-resume-report.json) **5 passed**, both with empty error lists and exit 0. Full serialized-state conservation, backup recovery and failed-load rollback remain covered.
 - [Survival domain checks](gameplay-fixes/survival-checks.txt): **47,678 assertions passed**, including all pickaxe tier gates, each ore taking at least 25% longer than stone, and each successive eligible tier mining that ore faster. [Broader domain checks](gameplay-fixes/domain-checks.txt) also passed.
 
-The [actual pause-menu capture after respawn](gameplay-fixes/respawn-and-quit.png) was visually inspected. An earlier iteration could choose a cave below flooded ground; it was corrected and both the domain fixture and final runtime check now explicitly reject that behavior. Only final gameplay captures/reports are maintained here.
+The actual pause-menu capture after respawn was visually inspected. An earlier iteration could choose a cave below flooded ground; it was corrected and both the domain fixture and final runtime check now explicitly reject that behavior. Only final gameplay captures/reports are maintained here.
 
 ## Reproduce and limits
 
