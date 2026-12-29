@@ -22,11 +22,11 @@ Run `-rr-verify -rr-ore-variants-review -rr-output <absolute-output-folder>` to 
 - A uniform **32³ = 32,768-cell ore chunk** with air around it produces **12 exterior triangles**. The same ore volume surrounded by opaque rock produces **zero visible triangles**. Those counts exercise the existing greedy mesher, not a new per-ore optimization.
 - [Sharing and timing measurements](ore-variants/ore-sharing.txt): one mesh reference across 256 objects and six shared world materials. Unity reports **917,326 runtime bytes** for that mesh, with **9,028 imported vertices**. This is Unity's object memory report, not a GPU-memory measurement or total scene memory.
 
-![Unity ore model and terrain pairs](ore-variants/ore-variants-unity.png)
+*Capture: Unity ore model and terrain pairs.*
 
-![256 ore props over the streamed world](ore-variants/ore-sharing-256.png)
+*Capture: 256 ore props over the streamed world.*
 
-[Iron held](ore-variants/ore-held-9.png) · [Copper held](ore-variants/ore-held-10.png) · [Coal held](ore-variants/ore-held-11.png) · [Gold held](ore-variants/ore-held-12.png) · [Diamond held](ore-variants/ore-held-13.png) · [Inventory](ore-variants/ore-variants-inventory.png)
+Iron held · Copper held · Coal held · Gold held · Diamond held · Inventory
 
 ## What these savings do and do not establish
 

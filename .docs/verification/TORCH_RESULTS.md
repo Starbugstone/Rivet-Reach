@@ -19,9 +19,9 @@ The [final build](torches/build-summary.txt) succeeded with **0 errors and 1 war
 
 | Held light disabled for comparison | Selected torch lighting the room |
 | --- | --- |
-| ![Same room without carried lighting](torches/held-torch-unlit-2026-09-12.png) | ![Held torch casting warm light](torches/held-torch-lit-2026-09-12.png) |
+| Same room without carried lighting | Held torch casting warm light |
 
-[Placed lighting disabled](torches/torches-unlit-2026-09-12.png) and [two placed lights enabled](torches/torches-lit-2026-09-12.png) preserve the independent placed-torch control.
+Placed lighting disabled and two placed lights enabled preserve the independent placed-torch control.
 
 ## Remaining limits
 

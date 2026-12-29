@@ -35,9 +35,9 @@ The final Windows run passed **44 assertions with zero runtime errors** on 2026-
 
 | Personal crafting | Workbench |
 | --- | --- |
-| ![One log makes four planks](crafting/starter-planks.png) | ![Placed workbench interaction prompt](crafting/starter-interact.png) |
-| ![Four planks make one workbench](crafting/starter-workbench.png) | ![Three planks and two sticks make a wooden pickaxe in the nine-slot workbench](crafting/starter-pickaxe.png) |
-| ![Two vertical planks make four sticks](crafting/starter-sticks.png) | ![Rebindable interaction control](crafting/starter-controls.png) |
+| One log makes four planks | Placed workbench interaction prompt |
+| Four planks make one workbench | Three planks and two sticks make a wooden pickaxe in the nine-slot workbench |
+| Two vertical planks make four sticks | Rebindable interaction control |
 
 ## Verification and reproduction
 

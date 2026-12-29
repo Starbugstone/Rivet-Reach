@@ -33,14 +33,14 @@ Final isolated build: **succeeded, zero errors and zero warnings**, 30.49 second
 
 The wiki export contains 131 items and 107 compiled recipes; its generated pages and **5,546 local links/images** passed validation in the isolated source tree. Fifteen matching equipment icons and twelve armor descriptions were refreshed.
 
-![Actual Unity armor with mixed tiers and both skins](equipment-art-2026-09-12-unity-front.png)
+*Capture: Actual Unity armor with mixed tiers and both skins.*
 
-![Actual Unity rear view with lower hair retained](equipment-art-2026-09-12-unity-back.png)
+*Capture: Actual Unity rear view with lower hair retained.*
 
-![Revised knee coverage in the actual crouch pose](equipment-art-2026-09-12-unity-crouch.png)
+*Capture: Revised knee coverage in the actual crouch pose.*
 
-![Equipped armor in the inventory portrait](equipment-art-2026-09-12-inventory.png)
+*Capture: Equipped armor in the inventory portrait.*
 
-![Actual palm-held iron ingot](equipment-art-2026-09-12-held-ingot.png)
+*Capture: Actual palm-held iron ingot.*
 
-![Actual palm-held iron armor](equipment-art-2026-09-12-held-armor.png)
+*Capture: Actual palm-held iron armor.*

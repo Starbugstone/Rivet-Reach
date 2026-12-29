@@ -87,7 +87,7 @@ Any optimization must retain collision/render agreement, revision-safe worker pu
 - Check audio levels/transition repetition, combat readability and food/tool progression during sustained play. No new balance defect is established by this audit; avoid speculative rebalancing before performance work.
 - Consolidate the main run guide around one candidate. Keep old feature-build paths explicitly historical, remove stale summary counts and link authoritative rules. The repository and issue labels use several earlier alpha numbers; release naming must be consistent in the actual package and player instructions.
 
-![September 27 native factory capture, including bright-sky HUD contrast and operating lights](release-readiness-2026-09-27/factory-clear.png)
+*Capture: September 27 native factory capture, including bright-sky HUD contrast and operating lights.*
 
 Actual 1920×1080 standalone screenshot from the scripted stress fixture, visually inspected during this audit. The shared machinery palette and connections are coherent in this view; it does not demonstrate all machines at every distance, subjective art acceptance or temporal frame integrity.
 

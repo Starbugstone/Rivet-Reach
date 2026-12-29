@@ -57,10 +57,10 @@ Review player: `Builds/RecipeBrowser/RivetReach.exe`. [Build identity](screen-re
 
 Inspected captures:
 
-- [Rebound second workbench, with no phantom output](screen-reuse-2026-09-11/rebound-workbench-no-phantom.png)
-- [New session with clean inventory and personal grid](screen-reuse-2026-09-11/new-session-clean-inventory.png)
-- [Reused processing recipe detail](screen-reuse-2026-09-11/crusher-recipe.png)
-- [Sidebar and crafting at 1024×768](screen-reuse-2026-09-11/sidebar-1024x768.png)
+- Rebound second workbench, with no phantom output
+- New session with clean inventory and personal grid
+- Reused processing recipe detail
+- Sidebar and crafting at 1024×768
 
 ## Reproduce and remaining limits
 

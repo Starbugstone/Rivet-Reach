@@ -20,4 +20,4 @@ Write `placement-facing-build` to `Logs/build-request.txt` to build in the open 
 
 ## Visual evidence and limits
 
-Actual native-player furnace screenshots from placement on each side: [south](placement-facing-2026-09-12/furnace-facing-0.png), [west](placement-facing-2026-09-12/furnace-facing-1.png), [north](placement-facing-2026-09-12/furnace-facing-2.png), [east](placement-facing-2026-09-12/furnace-facing-3.png). Visual inspection confirms the furnace opening faces the placement viewpoint. This is a placement/persistence regression, not a new asset-quality or whole-game performance review. Existing industrial model protrusions are outside the changed starter-station bounds check.
+Actual native-player furnace screenshots from placement on each side: south, west, north, east. Visual inspection confirms the furnace opening faces the placement viewpoint. This is a placement/persistence regression, not a new asset-quality or whole-game performance review. Existing industrial model protrusions are outside the changed starter-station bounds check.

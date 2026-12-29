@@ -32,94 +32,67 @@ Assets/RivetReach/Resources/Mobs/*.png filter=lfs diff=lfs merge=lfs -text
 Assets/RivetReach/Resources/Industry/*.fbx filter=lfs diff=lfs merge=lfs -text
 
 .docs/verification/industry-workshop-preview.mp4 filter=lfs diff=lfs merge=lfs -text
-.docs/verification/azure-ore/*.png filter=lfs diff=lfs merge=lfs -text
 
 .docs/concepts/multiblock/*.png filter=lfs diff=lfs merge=lfs -text
 
 .docs/verification/avatar-rework-2026-09-10-preview.mp4 filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/ore-variants/*.png filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/crafting-ux-2026-09-11/*.png filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/screen-reuse-2026-09-11/*.png filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/starter-stations-2026-09-12/*.png filter=lfs diff=lfs merge=lfs -text
 ArtSource/Stations/*.png filter=lfs diff=lfs merge=lfs -text
 
 Assets/RivetReach/Resources/Food/*.fbx filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/ore-drops-2026-09-12/*.png filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/item-appearance-2026-09-12/*.png filter=lfs diff=lfs merge=lfs -text
 
 .docs/verification/eating-2026-09-12-preview.mp4 filter=lfs diff=lfs merge=lfs -text
 
 ArtSource/Doors/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/doors-2026-09-12/*.png filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/lava-2026-09-13/*.png filter=lfs diff=lfs merge=lfs -text
 
 Assets/RivetReach/Resources/MobLoot/*.fbx filter=lfs diff=lfs merge=lfs -text
-.docs/verification/floater-2026-09-13/*.png filter=lfs diff=lfs merge=lfs -text
 
 ArtSource/RangedPump/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/ranged-pump-2026-09-13/*.png filter=lfs diff=lfs merge=lfs -text
 
 ArtSource/Bridges/*.png filter=lfs diff=lfs merge=lfs -text
 
 Assets/RivetReach/Resources/Farming/*.fbx filter=lfs diff=lfs merge=lfs -text
 ArtSource/Farming/*.png filter=lfs diff=lfs merge=lfs -text
 .docs/wiki/images/farming/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/farming-2026-09-13/*.png filter=lfs diff=lfs merge=lfs -text
 
 .docs/wiki/images/mobs/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/stability-2026-09-13/*.png filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/mob-spawning-2026-09-13/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/mob-light-2026-09-13/*.png filter=lfs diff=lfs merge=lfs -text
 
 Assets/RivetReach/Resources/Fishing/*.fbx filter=lfs diff=lfs merge=lfs -text
 ArtSource/Fishing/*.png filter=lfs diff=lfs merge=lfs -text
 .docs/wiki/images/fishing/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/fishing-2026-09-19/*.png filter=lfs diff=lfs merge=lfs -text
 
 Assets/RivetReach/Resources/Chickens/*.fbx filter=lfs diff=lfs merge=lfs -text
 Assets/RivetReach/Resources/Chickens/*.png filter=lfs diff=lfs merge=lfs -text
 ArtSource/Chickens/*.png filter=lfs diff=lfs merge=lfs -text
 .docs/wiki/images/chickens/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/chickens-2026-09-19/*.png filter=lfs diff=lfs merge=lfs -text
 
 Assets/RivetReach/Resources/Spawners/*.fbx filter=lfs diff=lfs merge=lfs -text
 Assets/RivetReach/Resources/Spawners/*.png filter=lfs diff=lfs merge=lfs -text
 ArtSource/Spawners/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/alpha-playtest-2026-09-19/*.png filter=lfs diff=lfs merge=lfs -text
 .docs/wiki/images/alpha-playtest/*.png filter=lfs diff=lfs merge=lfs -text
 
 ArtSource/Beds/*.png filter=lfs diff=lfs merge=lfs -text
 .docs/wiki/images/beds/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/beds-2026-09-19/*.png filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/wiki-catalog-2026-09-19/*.png filter=lfs diff=lfs merge=lfs -text
 
 ArtSource/Crates/*.png filter=lfs diff=lfs merge=lfs -text
 .docs/wiki/images/crates/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/crates-2026-09-19/*.png filter=lfs diff=lfs merge=lfs -text
 
 .docs/wiki/images/weather/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/weather-2026-09-19/*.png filter=lfs diff=lfs merge=lfs -text
 
 ArtSource/Renewables/*.png filter=lfs diff=lfs merge=lfs -text
 .docs/wiki/images/renewables/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/renewables-2026-09-19/*.png filter=lfs diff=lfs merge=lfs -text
 
 .docs/wiki/images/food-balance/*.png filter=lfs diff=lfs merge=lfs -text
 
-.docs/verification/release-review-2026-09-20/*.png filter=lfs diff=lfs merge=lfs -text
 .docs/wiki/images/release-review/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/food-balance-2026-09-19/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/factory-optimization-2026-09-22/**/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/release-readiness-2026-09-27/*.png filter=lfs diff=lfs merge=lfs -text
 
 .docs/wiki/images/components-2026-10-02/*.png filter=lfs diff=lfs merge=lfs -text
 
@@ -127,6 +100,5 @@ ArtSource/Renewables/*.png filter=lfs diff=lfs merge=lfs -text
 .docs/verification/factory-visibility-2026-10-02/*.mp4 filter=lfs diff=lfs merge=lfs -text
 
 .docs/wiki/images/alpha-guidance/*.png filter=lfs diff=lfs merge=lfs -text
-.docs/verification/alpha-guidance-2026-10-02/*.png filter=lfs diff=lfs merge=lfs -text
 
 .docs/wiki/images/alpha-0.1.0/*.png filter=lfs diff=lfs merge=lfs -text

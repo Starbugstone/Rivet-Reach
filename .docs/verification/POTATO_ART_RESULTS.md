@@ -18,11 +18,11 @@ The [Windows build](potato-art-2026-09-12-build.txt) succeeded with **zero error
 
 The runtime checks cover visible authored held geometry, shared palettes, three-mesh dropped stacks, actual inventory texture bindings and eating one baked potato to restore five food points. The final source renders and native screenshots were visually reviewed for the two distinct surfaces, palm contact, baked-opening orientation and icon readability.
 
-![Raw potato in hand](potato-art-2026-09-12-held-Potato.png)
+*Capture: Raw potato in hand.*
 
-![Baked potato in hand](potato-art-2026-09-12-held-BakedPotato.png)
+*Capture: Baked potato in hand.*
 
-[Inventory and matching item icons](potato-art-2026-09-12-potato-inventory.png) · [Dropped stacks](potato-art-2026-09-12-potato-drops.png).
+Inventory and matching item icons · Dropped stacks.
 
 ## Limits
 

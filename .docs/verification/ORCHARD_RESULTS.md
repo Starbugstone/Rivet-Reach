@@ -19,15 +19,15 @@ The native growth fixture advances the real scheduler by explicit fixed ticks to
 
 The [Blender source render](../../ArtSource/Orchard/apple-review.png) was inspected, followed by the actual Unity import and these native screenshots. The apple retains its red faceted body, stem and green leaf in the held/dropped presentations. Saplings show their small stem and leafy shoots as part of the terrain mesh. Eating raises the apple in the existing hand pose. Artistic acceptance and drop/growth balance remain for user play review.
 
-![Planted sapling](orchard-2026-09-12/saplings-planted.png)
+*Capture: Planted sapling.*
 
-![Apple held beside a regrown tree](orchard-2026-09-12/apple-held-orchard.png)
+*Capture: Apple held beside a regrown tree.*
 
-![Physical apples and saplings](orchard-2026-09-12/orchard-drops.png)
+*Capture: Physical apples and saplings.*
 
-![Eating an apple](orchard-2026-09-12/apple-eating.png)
+*Capture: Eating an apple.*
 
-[Inventory screenshot](orchard-2026-09-12/orchard-inventory.png).
+Inventory screenshot.
 
 ## Reproduction and remaining limits
 

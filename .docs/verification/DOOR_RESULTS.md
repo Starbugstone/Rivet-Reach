@@ -24,9 +24,9 @@ The final Windows build completed in **32.22 seconds with zero errors and zero w
 
 The [built-player report](doors-2026-09-12/runtime-report.json) passes **32 checks with no recorded Unity errors**, including actual right-click/held-use behavior, single-item consumption and recovery, two-cell collision, safe closing, blue cable control without electricity, imported pivot movement, absence of invisible creature footholds, and open-door save/load after topology/residency reconstruction. Native creature foothold and wall-grip queries now use current world collision, so an open door cannot supply invisible support.
 
-![Closed door and Blue Signal connection in Unity](doors-2026-09-12/door-signal-closed.png)
+*Capture: Closed door and Blue Signal connection in Unity.*
 
-![The same door opened through Blue Signal](doors-2026-09-12/door-signal-open.png)
+*Capture: The same door opened through Blue Signal.*
 
 The actual Blender closed/open renders and the Unity imports/screenshots were visually reviewed. The code-level and native checks establish only the workloads listed in their reports.
 

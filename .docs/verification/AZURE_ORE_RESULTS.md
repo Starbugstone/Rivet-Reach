@@ -24,7 +24,7 @@ Run the focused player check with `-rr-verify -rr-azure-review -rr-output <absol
 
 ![Azure model held in game](../wiki/images/azure-held.png)
 
-[Unity inspection model](azure-ore/azure-unity-model.png) · [Inventory and sidebar](azure-ore/azure-inventory.png)
+Unity inspection model · Inventory and sidebar
 
 ## Wiki and limits
 

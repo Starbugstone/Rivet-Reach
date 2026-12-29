@@ -33,10 +33,10 @@ The published wiki was verified through its live Home and electricity pages afte
 
 ## Actual player captures
 
-![Battery bank supplies a lamp after generation stops](workshop-battery-bank-powered-lamp-2026-09-10.png)
+*Capture: Battery bank supplies a lamp after generation stops.*
 
-![Battery bank interface](workshop-battery-bank-control-2026-09-10.png)
+*Capture: Battery bank interface.*
 
-![Held tank controller](workshop-held-163-2026-09-10.png)
+*Capture: Held tank controller.*
 
-Additional reviewed captures: [unpowered pump over renewable water](workshop-pump-unpowered-renewal-pool-2026-09-10.png), [pump intake status](workshop-pump-intake-status-2026-09-10.png), [ordinary block](workshop-held-3-2026-09-10.png), [pickaxe](workshop-held-41-2026-09-10.png), [sword](workshop-held-42-2026-09-10.png), [battery held in hand](workshop-held-168-2026-09-10.png).
+Additional reviewed captures: unpowered pump over renewable water, pump intake status, ordinary block, pickaxe, sword, battery held in hand.

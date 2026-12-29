@@ -27,10 +27,10 @@ Hardware: Intel Core i7-10750H, NVIDIA GeForce RTX 2060, 32,553 MB reported RAM,
 
 The actual player screenshots were inspected for readable controls and save status:
 
-- [Save Game](saves/save-game.png)
-- [Load Game and previous backup](saves/load-game.png)
-- [Continue Latest Save](saves/continue-latest-title.png)
-- [Expedition restored in a new process](saves/continued-expedition.png)
+- Save Game
+- Load Game and previous backup
+- Continue Latest Save
+- Expedition restored in a new process
 
 ## Reproduce and limits
 

@@ -6,7 +6,7 @@
 
 The rebuilt `Builds/RecipeBrowser/RivetReach.exe` passed **843 native pointer/UI assertions with no runtime errors**, including plain-click single fill with surplus materials, Shift-click top-up, unchanged repeated maximum fill, and maximum fill at both placed benches. The personal fixture starts with 19 planks: four go into each crafting slot and three remain in inventory; no output is crafted. The capture was visually inspected.
 
-- [Runtime report](shift-fill-grid-2026-09-12/runtime-report.json) and [personal-grid capture](shift-fill-grid-2026-09-12/shift-fill-grid-personal.png).
+- [Runtime report](shift-fill-grid-2026-09-12/runtime-report.json) and personal-grid capture.
 - [Build/source identity](shift-fill-grid-2026-09-12/build-identity.json) and [successful build, zero errors/warnings](shift-fill-grid-2026-09-12/build-summary.txt), Unity 6000.4.4f1.
 - [1,105 transfer assertions](shift-fill-grid-2026-09-12/transfer-checks.txt), [1,158,852 crafting assertions](shift-fill-grid-2026-09-12/crafting-checks.txt), [1,862 starter checks](shift-fill-grid-2026-09-12/starter-recipe-checks.txt) and [368 browser-index assertions](shift-fill-grid-2026-09-12/index-checks.txt) passed.
 
@@ -20,7 +20,7 @@ Verified on **2026-09-11** in Unity **6000.4.4f1 / URP 17.4.0**. Review player: 
 
 The sidebar contains **127 registered items** and indexes **91 grid recipes, 11 furnace recipes and 3 crusher processes**. Click an icon for production recipes; right-click for uses; Shift-click (or Ctrl-click) to place one recipe, or Ctrl+Shift-click to fill the maximum complete batch in the open compatible crafting grid. Recipe outputs and the Fill grid button select the exact displayed variant. R/U inspect hovered inventory slots while preserving stack gestures.
 
-![Item sidebar alongside ordinary personal crafting](crafting-ux-2026-09-11/sidebar-inventory.png)
+*Capture: Item sidebar alongside ordinary personal crafting.*
 
 ## Measured checks
 
@@ -42,11 +42,11 @@ Shift-click, Ctrl-click and Fill grid prepare real 2×2, 3×3 and 4×4 grids wit
 
 The final standalone captures were inspected for readable labels, icon presence, full grid layouts, opaque recipe backing and separation from the sidebar:
 
-- [Raw iron uses: furnace ingredients and alternative fuels](crafting-ux-2026-09-11/raw-iron-uses.png).
-- [Following a machine to its construction recipe and required 4×4 bench](crafting-ux-2026-09-11/machine-construction.png).
-- [Filled 3×3 workbench: wooden pickaxe ready to craft](crafting-ux-2026-09-11/ctrl-fill-workbench.png).
-- [Ctrl-filled 4×4 Machinist's Bench: crusher ready to craft](crafting-ux-2026-09-11/ctrl-fill-machinist.png).
-- [Sidebar at 1024×768](crafting-ux-2026-09-11/sidebar-1024x768.png).
+- Raw iron uses: furnace ingredients and alternative fuels.
+- Following a machine to its construction recipe and required 4×4 bench.
+- Filled 3×3 workbench: wooden pickaxe ready to craft.
+- Ctrl-filled 4×4 Machinist's Bench: crusher ready to craft.
+- Sidebar at 1024×768.
 
 ## Reproduce and remaining review
 

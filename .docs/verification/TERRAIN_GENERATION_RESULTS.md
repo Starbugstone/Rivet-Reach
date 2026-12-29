@@ -42,12 +42,12 @@ All eleven final ground/survey/cave captures were inspected. [Natural review coo
 
 | View | Observed result |
 | --- | --- |
-| [Grassland survey](terrain-survey-grassland.png), [ground](terrain-ground-grassland.png) | Rolling slopes, supported broadleaf trees and visible ground cover |
-| [Forest survey](terrain-survey-forest.png), [ground](terrain-ground-forest.png) | Stronger relief and a denser canopy, with nearby terrain/treetops present |
-| [Dunes survey](terrain-survey-desert.png), [ground](terrain-ground-desert.png) | Sandy ridges and sandstone faces alongside a blended alpine foothill |
-| [Badlands survey](terrain-survey-badlands.png), [ground](terrain-ground-badlands.png) | Red-clay terraces and mesas adjoining temperate terrain |
-| [Alpine survey](terrain-survey-alpine.png), [ground](terrain-ground-alpine.png) | Steep snowy ridges and foothills under distance fog; ground capture is a close material view |
-| [Corrected cavern](terrain-cave.png) | Continuous deeper walls/floor and exposed ore across multiple vertical chunks |
+| Grassland survey, ground | Rolling slopes, supported broadleaf trees and visible ground cover |
+| Forest survey, ground | Stronger relief and a denser canopy, with nearby terrain/treetops present |
+| Dunes survey, ground | Sandy ridges and sandstone faces alongside a blended alpine foothill |
+| Badlands survey, ground | Red-clay terraces and mesas adjoining temperate terrain |
+| Alpine survey, ground | Steep snowy ridges and foothills under distance fog; ground capture is a close material view |
+| Corrected cavern | Continuous deeper walls/floor and exposed ore across multiple vertical chunks |
 
 The current cave capture and readiness checks cover the corrected bounded vertical sight demand. They do not prove that every possible vista is free of streaming defects. Cave lighting still uses the existing ambient/fog system; this extension adds no voxel light propagation.
 

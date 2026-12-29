@@ -13,9 +13,9 @@ The 23 added wall checks run alongside the original 56 mob checks, including rea
 - [Runtime report](beetle-wall-runtime-report.json): 79 passing assertions, 19 path searches, beetle/prowler imports retaining 904/1,476 triangles.
 - [Build summary](beetle-wall-build.txt): zero errors and warnings. The build also completed the existing domain checks. A previous batch exhausted host memory; the successful batch used `-nographics` and two job workers in the isolated `Rivet-Reach-MobVerify` project, preserving the open user Editor.
 - [Source and artifact identity](beetle-wall-source-checks.json): the seven owned source/definition files match the tested build. The complete 311-file player was copied to `Builds/Mobs`; executable, gameplay assembly and resource hashes match the verified output.
-- [Actual Unity wall pose](beetle-wall-climb.png): the beetle reached this pose through normal provoked pursuit. The verifier briefly froze mob simulation while moving the review camera; the mesh and pose were not manually placed or painted. Visual inspection confirmed its head faces upward and its legs face the wall.
+- Actual Unity wall pose: the beetle reached this pose through normal provoked pursuit. The verifier briefly froze mob simulation while moving the review camera; the mesh and pose were not manually placed or painted. Visual inspection confirmed its head faces upward and its legs face the wall.
 
-![Rustback beetle climbing a voxel wall in the standalone player](beetle-wall-climb.png)
+*Capture: Rustback beetle climbing a voxel wall in the standalone player.*
 
 ## Evidence limits
 

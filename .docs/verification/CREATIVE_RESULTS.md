@@ -28,13 +28,13 @@ The [workshop follow-up](WORKSHOP_FOLLOWUP_RESULTS.md) adds measured pump power/
 
 ## Actual player captures
 
-![Creative catalog and draggable sidebar](creative-catalog-2026-09-10.png)
+*Capture: Creative catalog and draggable sidebar.*
 
-![Creative industrial workshop with separate power and Blue Signal routes](creative-workshop-2026-09-10.png)
+*Capture: Creative industrial workshop with separate power and Blue Signal routes.*
 
-![Player-built cross-chunk tank](creative-tank-2026-09-10.png)
+*Capture: Player-built cross-chunk tank.*
 
-Additional captures: [Escape toggle](creative-menu-2026-09-10.png), [flight controls](creative-flight-2026-09-10.png), [powered crusher](creative-crusher-2026-09-10.png), [tank controller](creative-tank-controls-2026-09-10.png), [pipe fittings](creative-pipe-fittings-2026-09-10.png). These Unity captures were visually inspected; the new battery source kit is documented in the workshop follow-up.
+Additional captures: Escape toggle, flight controls, powered crusher, tank controller, pipe fittings. These Unity captures were visually inspected; the new battery source kit is documented in the workshop follow-up.
 
 ## Reproduce and limits
 

@@ -12,9 +12,9 @@ The Windows review player is **`Builds/MobLight/RivetReach.exe`**, Unity **6000.
 - **24 asset/configuration/save assertions passed:** [checks](mob-light-2026-09-13/asset-and-save-checks.txt), which also contains one checkpoint-path diagnostic. Real pre-light cave-profile, pre-habitat schema-10 and pre-Floater schema-7 checkpoints remain readable. Unknown light/support/health/item changes are rejected. Invalid light ranges are rejected for authors.
 - The mob importer’s missing-definition fallback now recreates the same dark-ground defaults and underground/non-nocturnal Floater profile. Existing authored definitions are preserved. The subsequent [Editor compile/export](mob-light-2026-09-13/editor-authoring.json) passed; this Editor-only correction does not change the tested player DLL.
 
-![An existing Floater beside a placed torch in an underground room](mob-light-2026-09-13/lit-cave-spawn-floor.png)
+*Capture: An existing Floater beside a placed torch in an underground room.*
 
-The floor measures level 12; natural spawning is rejected. The visible Floater was explicitly placed to verify that lighting does not remove existing creatures. [Generated cave capture](mob-light-2026-09-13/floater-cave.png) shows the cave-dwelling model with the same build.
+The floor measures level 12; natural spawning is rejected. The visible Floater was explicitly placed to verify that lighting does not remove existing creatures. Generated cave capture shows the cave-dwelling model with the same build.
 
 The earlier [cave-habitat results](FLOATER_RESULTS.md) retain their own pre-light build identity.
 
@@ -24,4 +24,4 @@ The numerical threshold is a working balance choice, not a user-specified value 
 
 ## Wiki publication
 
-[Deployment 34767623779](https://github.com/Starbugstone/Rivet-Reach/actions/runs/34767623779) passed from source `f3dd1fe`, publishing wiki `1767289` after validating **200 pages / 8,116 links and images**. [Live Chromium evidence](mob-light-2026-09-13/wiki-publication.json) confirms the new rules and images on Mobs, Floater and Floater Rock, navigation between guides, and a 390-pixel mobile Floater page without document overflow. [Desktop](mob-light-2026-09-13/wiki-mobs-desktop.png) and [mobile](mob-light-2026-09-13/wiki-floater-mobile.png) captures record the deployed rendering.
+[Deployment 34767623779](https://github.com/Starbugstone/Rivet-Reach/actions/runs/34767623779) passed from source `f3dd1fe`, publishing wiki `1767289` after validating **200 pages / 8,116 links and images**. [Live Chromium evidence](mob-light-2026-09-13/wiki-publication.json) confirms the new rules and images on Mobs, Floater and Floater Rock, navigation between guides, and a 390-pixel mobile Floater page without document overflow. Desktop and mobile captures record the deployed rendering.

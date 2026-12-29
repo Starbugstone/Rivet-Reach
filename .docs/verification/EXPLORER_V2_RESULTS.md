@@ -18,7 +18,7 @@ Working review candidate dated 2026-10-02. [EXPLORER_V2.md](../EXPLORER_V2.md) o
 
 A back-face-culled Blender review found and corrected inverted pieces, and a skin-weight seam that opened at the trouser seat. The generator now orients every connected piece automatically: closed pieces by signed volume, open shells by a decisive vote against the nearest bone. It also welds coincident garment vertices with averaged weights. These checks do not prove the absence of every intersection.
 
-Source renders: [front](explorer-v2-2026-10-02-blender-front.png), [back](explorer-v2-2026-10-02-blender-back.png), [first-person arms](explorer-v2-2026-10-02-blender-first-person.png).
+Source renders: front, back, first-person arms.
 
 ## Unity import and gameplay (6000.4.4f1)
 
@@ -42,9 +42,9 @@ Source renders: [front](explorer-v2-2026-10-02-blender-front.png), [back](explor
 An earlier animation sample on this same build measured 1.55 ms mean while another project's Unity batch job held the CPU at 100%. It is retained as a contended outlier, not a representative cost. These frame figures describe a capped, shared machine. They do not establish the 0.1.0 steady-60 FPS target in busy factories.
 
 In-game captures:
-- [Front](explorer-v2-2026-10-02-unity-front.png), [back](explorer-v2-2026-10-02-unity-back.png) and [face](explorer-v2-2026-10-02-unity-face.png) with the Foundry / Steel preset, plus the [Verdigris / Ochre preset](explorer-v2-2026-10-02-unity-verdigris.png), which shows independently tinted skin, hair, eyes and clothing.
-- First person: [pickaxe](explorer-v2-2026-10-02-first-person-pickaxe.png) and [Verdigris blade](explorer-v2-2026-10-02-first-person-blade-verdigris.png).
-- [Fitted armor](explorer-v2-2026-10-02-armor.png) with helmets hiding goggles and crown hair, and the [inventory portrait](explorer-v2-2026-10-02-inventory-portrait.png).
+- Front, back and face with the Foundry / Steel preset, plus the Verdigris / Ochre preset, which shows independently tinted skin, hair, eyes and clothing.
+- First person: pickaxe and Verdigris blade.
+- Fitted armor with helmets hiding goggles and crown hair, and the inventory portrait.
 
 ## Not re-run and remaining review
 

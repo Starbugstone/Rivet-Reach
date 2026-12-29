@@ -2,7 +2,7 @@
 
 Implemented on 2026-09-09 (Europe/Paris) following the user's request for AAA-style arcade presentation. This report maintains the effects workload. [Terrain](TERRAIN_GENERATION_RESULTS.md) and [day/night](DAY_NIGHT_RESULTS.md) own current landscape/sky evidence; artistic acceptance remains a review decision.
 
-**2026-09-12 follow-up:** the user requested removal of the cyan glow above the punching hand. `ArcadePresentation` no longer creates or updates the first-person swing ribbon, including held-item swings. The [2026-09-12 build](swing-ribbon-removal-build.txt) of `Builds/Performance/RivetReach.exe` passed with zero errors/warnings, and the existing [effects suite](swing-ribbon-removal-runtime-report.json) passed all 32 assertions with no Unity errors. The [actual punching capture](swing-ribbon-removal-punch.png) was inspected and shows no cyan trail. This local build includes concurrent workspace changes; the focused change owns only the ribbon removal. The captures and measurements below describe the original 2026-09-09 treatment and still show that former effect; they are not verification of this removal.
+**2026-09-12 follow-up:** the user requested removal of the cyan glow above the punching hand. `ArcadePresentation` no longer creates or updates the first-person swing ribbon, including held-item swings. The [2026-09-12 build](swing-ribbon-removal-build.txt) of `Builds/Performance/RivetReach.exe` passed with zero errors/warnings, and the existing [effects suite](swing-ribbon-removal-runtime-report.json) passed all 32 assertions with no Unity errors. The actual punching capture was inspected and shows no cyan trail. This local build includes concurrent workspace changes; the focused change owns only the ribbon removal. The captures and measurements below describe the original 2026-09-09 treatment and still show that former effect; they are not verification of this removal.
 
 ## Actual player views
 
@@ -10,9 +10,9 @@ Implemented on 2026-09-09 (Europe/Paris) following the user's request for AAA-st
 
 | Mining contact and cracks | Accepted block placement |
 |---|---|
-| ![Mining cracks and a swing ribbon](arcade-mining.png) | ![Placement ring on the new block](arcade-placement.png) |
+| Mining cracks and a swing ribbon | Placement ring on the new block |
 
-[Break debris](arcade-break.png), [sustained impact effects](arcade-impact.png) and [effect-intensity settings](arcade-settings.png) provide further actual player views.
+Break debris, sustained impact effects and effect-intensity settings provide further actual player views.
 
 ## Implemented treatment
 
@@ -23,7 +23,7 @@ Implemented on 2026-09-09 (Europe/Paris) following the user's request for AAA-st
 - Six reusable particle systems, a **728-particle ceiling**, local burst throttling, floating-origin handling, immediate pause support and a persistent **Effect intensity** setting. Zero suppresses optional bursts and ribbons while mining progress remains available.
 - Original Blender sources, explicit FBX imports and original shaders. The added runtime module is the pinned Editor's built-in particle system.
 
-The [content pipeline](../CONTENT_PIPELINE.md#arcade-presentation-and-dynamic-feedback) owns detailed authoring and effect boundaries. The [debris source report](../../ArtSource/Effects/asset-report.json) records **44 stone-chip, 44 wood-splinter and 104 leaf triangles**, with one material each. The [actual Blender source render](arcade-debris-blender.png) was checked separately from the Unity views. No external art or effect pack was imported.
+The [content pipeline](../CONTENT_PIPELINE.md#arcade-presentation-and-dynamic-feedback) owns detailed authoring and effect boundaries. The [debris source report](../../ArtSource/Effects/asset-report.json) records **44 stone-chip, 44 wood-splinter and 104 leaf triangles**, with one material each. The actual Blender source render was checked separately from the Unity views. No external art or effect pack was imported.
 
 ## Verification
 

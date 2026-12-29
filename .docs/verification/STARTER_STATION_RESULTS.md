@@ -28,15 +28,15 @@ The [survival checks](starter-stations-2026-09-12/survival-checks.txt) passed **
 
 The [built-player report](starter-stations-2026-09-12/runtime-report.json) passed **47 checks** without Unity errors, covering keyboard Interact and mouse Use for all three stations, the 3×3 workbench and 27-slot chest, actual held/dropped mesh references, burning/cold embers, iron smelting, view release/reconstruction, save/load and mining recovery of exactly 17 stored ingots. Run the focused review with [Verify-StarterStations.ps1](../../Tools/Verify-StarterStations.ps1).
 
-![Actual workshop comparison, including the existing Machinist’s Bench](starter-stations-2026-09-12/station-workshop.png)
+*Capture: Actual workshop comparison, including the existing Machinist’s Bench.*
 
-![Workbench in Unity](starter-stations-2026-09-12/station-workbench.png)
+*Capture: Workbench in Unity.*
 
-![Chest in Unity](starter-stations-2026-09-12/station-chest.png)
+*Capture: Chest in Unity.*
 
-![Burning furnace in Unity](starter-stations-2026-09-12/station-furnace.png)
+*Capture: Burning furnace in Unity.*
 
-The [rear view](starter-stations-2026-09-12/station-back.png), [cold firebox](starter-stations-2026-09-12/station-furnace-cold.png) and [held chest](starter-stations-2026-09-12/station-held-chest.png) were also visually inspected against the source meshes. The three station interfaces and remaining held views are retained in the same evidence folder.
+The rear view, cold firebox and held chest were also visually inspected against the source meshes. The three station interfaces and remaining held views are retained in the same evidence folder.
 
 ## Player wiki
 
@@ -44,7 +44,7 @@ The [workbench](https://github.com/Starbugstone/Rivet-Reach/wiki/Item-workbench)
 
 The [source checks](starter-stations-2026-09-12/wiki-source-checks.txt) passed for **128 item pages, 106 recipes, 137 total pages and 5,480 local links/images**. All **401** export source fingerprints matched the staged tree. The export includes the separately committed ore, potato and hand-crank updates; these catalog additions do not change the identity of the earlier station game build.
 
-[Automatic deployment 34686544958](https://github.com/Starbugstone/Rivet-Reach/actions/runs/34686544958) succeeded from repository commit `15aef1a`, publishing wiki commit `ddb4466`. All **280** published files, including the manifest, matched the reviewed publisher output byte-for-byte. Live Chromium review loaded the three station close-ups and Home workshop image without missing images, and followed the chest’s Planks ingredient icon to the correct item page. The live item index loaded all 128 icons with no missing or unlinked images. The three public station PNG URLs returned the exact reviewed 256×256 icon bytes. The [live chest page screenshot](starter-stations-2026-09-12/wiki-chest.png) records the rendered result.
+[Automatic deployment 34686544958](https://github.com/Starbugstone/Rivet-Reach/actions/runs/34686544958) succeeded from repository commit `15aef1a`, publishing wiki commit `ddb4466`. All **280** published files, including the manifest, matched the reviewed publisher output byte-for-byte. Live Chromium review loaded the three station close-ups and Home workshop image without missing images, and followed the chest’s Planks ingredient icon to the correct item page. The live item index loaded all 128 icons with no missing or unlinked images. The three public station PNG URLs returned the exact reviewed 256×256 icon bytes. The live chest page screenshot records the rendered result.
 
 ## Remaining limits
 

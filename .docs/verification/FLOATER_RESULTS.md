@@ -16,11 +16,11 @@ The reusable profile has no hostile AI/state dependency. Hostile mobs consume it
 
 ## Reviewed visuals
 
-![A Floater hovering inside a generated underground cave](mob-spawning-2026-09-13/floater-cave.png)
+*Capture: A Floater hovering inside a generated underground cave.*
 
 This is an actual **2026-09-13** native-player capture inside a generated cave, with a temporary point light for review. The shaft test removes overhead cover and refills non-placeable ore cells with stone before capture. The natural-spawn assertions run separately from this deliberately framed encounter. The image demonstrates the underground setting and supported hover; it is not a new art-authoring pass.
 
-The original models and icons are unchanged. Retained [Unity import evidence](floater-2026-09-13/import-report.txt) records the Floater’s 1,266 triangles, seven bones, one material and four actions, and the rock’s 116 triangles. Earlier same-day Blender [front](floater-2026-09-13/blender-front.png) and [back](floater-2026-09-13/blender-back.png) renders remain the source-art review. The [rock-drop](floater-2026-09-13/floater-rock-drop.png), [held-rock](floater-2026-09-13/floater-rock-held.png) and [inventory](floater-2026-09-13/floater-rock-inventory.png) captures retain their earlier build identity; combat balance and art acceptance remain playtest concerns.
+The original models and icons are unchanged. Retained [Unity import evidence](floater-2026-09-13/import-report.txt) records the Floater’s 1,266 triangles, seven bones, one material and four actions, and the rock’s 116 triangles. Earlier same-day Blender front and back renders remain the source-art review. The rock-drop, held-rock and inventory captures retain their earlier build identity; combat balance and art acceptance remain playtest concerns.
 
 ## Reproduce
 
@@ -30,4 +30,4 @@ In an idle pinned Editor, request `floater-caves-build` through `Logs/build-requ
 
 [Deployment run 34762827286](https://github.com/Starbugstone/Rivet-Reach/actions/runs/34762827286) succeeded, publishing wiki commit `6d3e2a7` from game commit `8496554`. Its checkout validated **199 pages and 8,098 local links/images**, with 177 item pages and 163 recipes.
 
-Live Chromium review confirmed the cave-only guide text and all three in-game images, followed the Floater Rock link to its updated acquisition text and loaded inventory icon, and verified the Mobs page’s shared hostile/passive habitat and support-block explanation. All three checked pages fit a **390×844** viewport without horizontal document overflow. Reviewed captures: [Floater guide](mob-spawning-2026-09-13/wiki-floater-mobile.png), [Floater Rock](mob-spawning-2026-09-13/wiki-rock-mobile.png).
+Live Chromium review confirmed the cave-only guide text and all three in-game images, followed the Floater Rock link to its updated acquisition text and loaded inventory icon, and verified the Mobs page’s shared hostile/passive habitat and support-block explanation. All three checked pages fit a **390×844** viewport without horizontal document overflow. Reviewed captures: Floater guide, Floater Rock.

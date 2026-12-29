@@ -98,7 +98,7 @@ Actual Windows captures, October 3, 2026. Settings were reviewed at 1920×1080 a
 
 ![Expanded diagnostics at interface scale 0.85](../wiki/images/performance-plan/timing-overlay.png)
 
-Further focused evidence: [720p settings at 0.85](performance-plan-2026-10-03/player-720p/settings-scale085.png), [male skin 0](performance-plan-2026-10-03/player-1080p/portrait-male-0.png), [male skin 1](performance-plan-2026-10-03/player-1080p/portrait-male-1.png), [female skin 0](performance-plan-2026-10-03/player-1080p/portrait-female-0.png), [female skin 1](performance-plan-2026-10-03/player-1080p/portrait-female-1.png), [chickens and chick](performance-plan-2026-10-03/captures/chickens-adult-and-chick.png), [feeding](performance-plan-2026-10-03/captures/chickens-feeding.png), [operating workshop](performance-plan-2026-10-03/captures/industry-workshop-running.png), [40 L pump destination](performance-plan-2026-10-03/captures/ranged-pump-destination.png), [placed bed](performance-plan-2026-10-03/captures/bed-placed.png) and [Survival Workbench](performance-plan-2026-10-03/captures/survival-workbench.png). These validate the affected paths and presentation; they are not a full-game artistic review.
+Further focused evidence: 720p settings at 0.85, male skin 0, male skin 1, female skin 0, female skin 1, chickens and chick, feeding, operating workshop, 40 L pump destination, placed bed and Survival Workbench. These validate the affected paths and presentation; they are not a full-game artistic review.
 
 ### Wiki and remaining limits
 

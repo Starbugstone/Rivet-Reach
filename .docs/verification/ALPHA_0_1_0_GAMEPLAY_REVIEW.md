@@ -75,12 +75,12 @@ The corrected native survey completed **six 120-second observations**, with **no
 
 | Seed / observation | Beetles | Prowlers | Floaters | Chickens after two minutes | Native capture |
 | --- | ---: | ---: | ---: | ---: | --- |
-| 246813, surface day | 0 | 0 | 4 | **18** | [Day shore](alpha-gameplay-review-2026-10-02/246813-surface-day.png) |
-| 246813, surface night | **8** | **6** | 0 | 0 | [Night shore](alpha-gameplay-review-2026-10-02/246813-surface-night.png) |
-| 246813, deep cave day | 0 | 0 | **4** | 0 | [Cave](alpha-gameplay-review-2026-10-02/246813-deep-cave-day.png) |
-| 777, surface day | 0 | 0 | 1 | **24** | [Day surface](alpha-gameplay-review-2026-10-02/777-surface-day.png) |
-| 777, surface night | **8** | **6** | 0 | 0 | [Night surface](alpha-gameplay-review-2026-10-02/777-surface-night.png) |
-| 777, deep cave day | 0 | 0 | **4** | 0 | [Cave](alpha-gameplay-review-2026-10-02/777-deep-cave-day.png) |
+| 246813, surface day | 0 | 0 | 4 | **18** | Day shore |
+| 246813, surface night | **8** | **6** | 0 | 0 | Night shore |
+| 246813, deep cave day | 0 | 0 | **4** | 0 | Cave |
+| 777, surface day | 0 | 0 | 1 | **24** | Day surface |
+| 777, surface night | **8** | **6** | 0 | 0 | Night surface |
+| 777, deep cave day | 0 | 0 | **4** | 0 | Cave |
 
 Both night populations reached the natural cap: first sampled at **31.0 and 27.0 seconds**. Both cave samples reached four Floaters at **17.0 and 11.0 seconds**. No cage-origin creatures appeared. The counters include creatures outside the camera view and in surrounding cave pockets; the surface-day Floaters are consistent with the cave-only profile, not evidence that they spawned on grass. A filled cap does not establish that those creatures are visible or reachable along the player's route.
 
@@ -104,11 +104,11 @@ The native captures confirm distinct forest, sand, clay and snow palettes, subst
 
 **Visible work remains:** distant terrain/trees show **black silhouettes and grey bands** in the new dunes, badlands and sea views. The earlier same-day, default-distance elevated factory capture also exposes a black/grey water-edge region. The new observer uses radius four, so these captures do not establish the exact boundary at every shipping setting; they do establish a presentation problem to reproduce and resolve with ordinary camera movement, lighting readiness and fog coverage. The shader's missing-light-page fallback is a useful diagnostic lead, not a confirmed root cause. Bright-sky HUD/help text also loses contrast. Repetitive tree silhouettes and abrupt material transitions are secondary art polish, after the boundary fault.
 
-![Native badlands view with the black distant tree band](alpha-gameplay-review-2026-10-02/scenery-777-Badlands.png)
+*Capture: Native badlands view with the black distant tree band.*
 
-![Native forest view showing the current canopy, ground materials and sky/HUD contrast](alpha-gameplay-review-2026-10-02/scenery-777-Forest.png)
+*Capture: Native forest view showing the current canopy, ground materials and sky/HUD contrast.*
 
-Additional direct captures: [dunes](alpha-gameplay-review-2026-10-02/scenery-777-Desert.png), [alpine](alpha-gameplay-review-2026-10-02/scenery-777-Alpine.png), [sea](alpha-gameplay-review-2026-10-02/scenery-777-Sea.png). These are inspection viewpoints, not proof of smooth movement, tearing-free presentation, audio quality or completion of a walking route. Audio assets/routing exist, but a fresh listening/mix assessment was not performed in this review.
+Additional direct captures: dunes, alpine, sea. These are inspection viewpoints, not proof of smooth movement, tearing-free presentation, audio quality or completion of a walking route. Audio assets/routing exist, but a fresh listening/mix assessment was not performed in this review.
 
 The generator produced **26 rooms across 192 sampled 128×128 regions**; three of twelve seeds had no room within the sampled 512×512 area. All 26 were connected-mode rooms. This is a measured 13.5% regional occurrence in this sample, not a contradiction of the 45% candidate setting: placement must also succeed. It is far too small a successful-room sample to judge the intended 99/1 connected/buried split. These rooms offer cages/Floater encounters, not a developed treasure/landmark reward set. Do not make discovering one particular room an unavoidable first-factory prerequisite.
 

@@ -76,7 +76,7 @@ The real water/lava scenario passes **53 assertions**, exits 0 and reports no er
 | paused-return | 450 | 11.163 | 12.968 | 0 |
 | source-removal-drain | 3,148 | 11.155 | 11.738 | 0 |
 
-Across **12,218 frames**, six exceed the floor; the worst is **37.139 ms**. Pulsed fronts intentionally leave pending work at the sampling boundary; the later drainage audit proves convergence. Occupied flow cells are not liquid-volume conservation units. Setup, captures, audits and subsequent paused settle tails are excluded from timed windows. [Flowing water/lava](factory-optimization-2026-09-22/Native1/fluid-stress/fluid-stress-water-lava.png) and [drained basins](factory-optimization-2026-09-22/Native1/fluid-stress/fluid-stress-drained.png) were visually inspected.
+Across **12,218 frames**, six exceed the floor; the worst is **37.139 ms**. Pulsed fronts intentionally leave pending work at the sampling boundary; the later drainage audit proves convergence. Occupied flow cells are not liquid-volume conservation units. Setup, captures, audits and subsequent paused settle tails are excluded from timed windows. Flowing water/lava and drained basins were visually inspected.
 
 ## Remaining tail latency
 
@@ -105,4 +105,4 @@ Use `Tools/prepare_shader_comparison.py <isolated-project> --reference 3034df3`,
 
 ## Publication
 
-Implementation and evidence were pushed as repository commit `220f344`. [Wiki deployment 35720822956](https://github.com/Starbugstone/Rivet-Reach/actions/runs/35720822956) passed and published wiki commit `a7412e0`. Chromium review of the live [gallery](https://github.com/Starbugstone/Rivet-Reach/wiki/Release-review-gallery) and [diagnostics page](https://github.com/Starbugstone/Rivet-Reach/wiki/Performance-diagnostics) confirmed the September 22 captures, all four full-resolution gallery images loaded, both diagnostics images loaded, and the current gains/remaining-floor-failure text and report links. [Gallery rendering](factory-optimization-2026-09-22/publication/gallery-live.png) and [diagnostics rendering](factory-optimization-2026-09-22/publication/diagnostics-live.png) record this check.
+Implementation and evidence were pushed as repository commit `220f344`. [Wiki deployment 35720822956](https://github.com/Starbugstone/Rivet-Reach/actions/runs/35720822956) passed and published wiki commit `a7412e0`. Chromium review of the live [gallery](https://github.com/Starbugstone/Rivet-Reach/wiki/Release-review-gallery) and [diagnostics page](https://github.com/Starbugstone/Rivet-Reach/wiki/Performance-diagnostics) confirmed the September 22 captures, all four full-resolution gallery images loaded, both diagnostics images loaded, and the current gains/remaining-floor-failure text and report links. Gallery rendering and diagnostics rendering record this check.

@@ -41,9 +41,9 @@ The [build identity](crafting-ux-2026-09-11/build-identity.json) records executa
 
 The following final player captures were visually inspected:
 
-![Maximum fill prepares four workbenches from nineteen planks, leaving three in inventory](crafting-ux-2026-09-11/maximum-recipe-fill.png)
+*Capture: Maximum fill prepares four workbenches from nineteen planks, leaving three in inventory.*
 
-![One right-drag places a plank in each personal crafting cell while keeping fifteen on the cursor](crafting-ux-2026-09-11/right-drag-pattern.png)
+*Capture: One right-drag places a plank in each personal crafting cell while keeping fifteen on the cursor.*
 
 [Browser verification](RECIPE_BROWSER_RESULTS.md) includes the current bench and small-window captures. User playfeel acceptance remains separate from automated pointer acceptance.
 

@@ -21,22 +21,22 @@ Initial fresh imports hit native Bee backend failures, including access violatio
 
 Screenshots below are actual player output. Phase portraits use a 35° camera FOV and hide scene geometry to review the sky at the same 22:00 position; ordinary play retains the player's FOV, terrain, hands and normal cloud motion.
 
-![Sun setting in the west](day-night-02-sunset.png)
+*Capture: Sun setting in the west.*
 
-![Night terrain with full moon illumination](day-night-03-full-moon-landscape.png)
+*Capture: Night terrain with full moon illumination.*
 
 | Phase | Actual sky capture |
 | --- | --- |
-| New moon | [View](day-night-phase-0.png) |
-| Waxing crescent | [View](day-night-phase-1.png) |
-| First quarter | [View](day-night-phase-2.png) |
-| Waxing gibbous | [View](day-night-phase-3.png) |
-| Full moon | [View](day-night-phase-4.png) |
-| Waning gibbous | [View](day-night-phase-5.png) |
-| Last quarter | [View](day-night-phase-6.png) |
-| Waning crescent | [View](day-night-phase-7.png) |
+| New moon | View |
+| Waxing crescent | View |
+| First quarter | View |
+| Waxing gibbous | View |
+| Full moon | View |
+| Waning gibbous | View |
+| Last quarter | View |
+| Waning crescent | View |
 
-Additional captures: [noon](day-night-01-noon.png), [sunrise](day-night-05-sunrise.png), [moonless terrain](day-night-04-new-moon-landscape.png).
+Additional captures: noon, sunrise, moonless terrain.
 
 ## Practical limits
 

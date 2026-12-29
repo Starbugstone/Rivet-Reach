@@ -12,11 +12,11 @@ The [Windows build](ore-drops-2026-09-12/build-summary.txt) succeeded with **zer
 
 The actual drops, held models and inventory screenshots were visually inspected against the existing ore graphics.
 
-![Mined copper drop](ore-drops-2026-09-12/ore-drop-16.png)
+*Capture: Mined copper drop.*
 
-![Mined iron drop](ore-drops-2026-09-12/ore-drop-15.png)
+*Capture: Mined iron drop.*
 
-[Held copper](ore-drops-2026-09-12/ore-drop-held-16.png) · [held iron](ore-drops-2026-09-12/ore-drop-held-15.png) · [copper inventory](ore-drops-2026-09-12/ore-drop-inventory-16.png) · [both inventory icons](ore-drops-2026-09-12/ore-drop-inventory-15.png). This is a focused presentation/processing check, not a new factory-scale performance measurement or a full save/load regression.
+Held copper · held iron · copper inventory · both inventory icons. This is a focused presentation/processing check, not a new factory-scale performance measurement or a full save/load regression.
 
 ## Wiki
 
